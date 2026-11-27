@@ -1,0 +1,4 @@
+.sarab-logo{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;line-height:1;vertical-align:middle}
+.sarab-logo svg{width:30px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;overflow:visible}
+.sarab-logo span{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:19px;letter-spacing:.38em;margin-right:-.38em}
+.sarab-logo-link{display:inline-flex;align-items:center}
